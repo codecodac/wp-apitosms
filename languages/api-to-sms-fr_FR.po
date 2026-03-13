@@ -1,0 +1,246 @@
+# SelfHosted SMS - French Translation
+# Copyright (C) 2024 ApiToSMS
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SelfHosted SMS 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-28 00:00+0000\n"
+"PO-Revision-Date: 2024-02-28 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "API Settings"
+msgstr "Paramètres API"
+
+msgid "API Token"
+msgstr "Jeton API"
+
+msgid "API token is required."
+msgstr "Le jeton API est requis."
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Admin Notifications"
+msgstr "Notifications administrateur"
+
+msgid "Admin Phone Number"
+msgstr "Numéro de téléphone administrateur"
+
+msgid "All messages failed validation."
+msgstr "Tous les messages ont échoué à la validation."
+
+msgid "Allow customers to opt out of SMS notifications."
+msgstr "Permettre aux clients de se désinscrire des notifications SMS."
+
+msgid "Available Hooks"
+msgstr "Hooks disponibles"
+
+msgid "Available Placeholders"
+msgstr "Variables disponibles"
+
+msgid "Configure notifications sent to store administrators."
+msgstr "Configurer les notifications envoyées aux administrateurs de la boutique."
+
+msgid "Configure when and how SMS notifications are sent."
+msgstr "Configurer quand et comment les notifications SMS sont envoyées."
+
+msgid "Configure which order statuses should trigger SMS notifications."
+msgstr "Configurer quels statuts de commande doivent déclencher des notifications SMS."
+
+msgid "Configure your SelfHosted SMS server connection."
+msgstr "Configurer votre connexion au serveur SelfHosted SMS."
+
+msgid "Connection failed:"
+msgstr "Échec de la connexion :"
+
+msgid "Connection successful!"
+msgstr "Connexion réussie !"
+
+msgid "Customize the SMS messages sent for each order status."
+msgstr "Personnaliser les messages SMS envoyés pour chaque statut de commande."
+
+msgid "Customize your message templates for each status."
+msgstr "Personnaliser vos modèles de messages pour chaque statut."
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Developer API"
+msgstr "API développeur"
+
+msgid "Docs"
+msgstr "Documentation"
+
+msgid "Documentation"
+msgstr "Documentation"
+
+msgid "Enable Order Notifications"
+msgstr "Activer les notifications de commande"
+
+msgid "Enter phone number with country code."
+msgstr "Entrez le numéro de téléphone avec l'indicatif du pays."
+
+msgid "Failed to send:"
+msgstr "Échec de l'envoi :"
+
+msgid "Filters"
+msgstr "Filtres"
+
+msgid "Go to Settings and enter your SelfHosted SMS API Token (from apitosms.com)."
+msgstr "Allez dans Paramètres et entrez votre jeton API SelfHosted SMS (depuis apitosms.com)."
+
+msgid "Hook"
+msgstr "Hook"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Message %d: Invalid phone number format."
+msgstr "Message %d : Format de numéro de téléphone invalide."
+
+msgid "Message %d: Message text is required."
+msgstr "Message %d : Le texte du message est requis."
+
+msgid "Message Templates"
+msgstr "Modèles de messages"
+
+msgid "Message sent when order status changes to %s."
+msgstr "Message envoyé lorsque le statut de commande passe à %s."
+
+msgid "New Order Notifications"
+msgstr "Notifications de nouvelle commande"
+
+msgid "No SMS messages logged yet."
+msgstr "Aucun message SMS enregistré pour le moment."
+
+msgid "No messages to send."
+msgstr "Aucun message à envoyer."
+
+msgid "Notification Settings"
+msgstr "Paramètres de notification"
+
+msgid "Notify on Status"
+msgstr "Notifier au statut"
+
+msgid "Order"
+msgstr "Commande"
+
+msgid "Permission denied."
+msgstr "Permission refusée."
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Phone Number"
+msgstr "Numéro de téléphone"
+
+msgid "Phone and message are required."
+msgstr "Le téléphone et le message sont requis."
+
+msgid "Phone number to receive admin notifications."
+msgstr "Numéro de téléphone pour recevoir les notifications administrateur."
+
+msgid "Placeholder"
+msgstr "Variable"
+
+msgid "Please configure your API settings before sending SMS."
+msgstr "Veuillez configurer vos paramètres API avant d'envoyer des SMS."
+
+msgid "Quick Start"
+msgstr "Démarrage rapide"
+
+msgid "SMS Log"
+msgstr "Journal SMS"
+
+msgid "SMS Opt-out"
+msgstr "Désinscription SMS"
+
+msgid "SMS sent successfully!"
+msgstr "SMS envoyé avec succès !"
+
+msgid "Select which order statuses should trigger SMS notifications."
+msgstr "Sélectionnez les statuts de commande qui doivent déclencher des notifications SMS."
+
+msgid "SelfHosted SMS"
+msgstr "SelfHosted SMS"
+
+msgid "SelfHosted SMS API is not configured."
+msgstr "L'API SelfHosted SMS n'est pas configurée."
+
+msgid "SelfHosted SMS is not configured. Please %s to start sending SMS notifications."
+msgstr "SelfHosted SMS n'est pas configuré. Veuillez %s pour commencer à envoyer des notifications SMS."
+
+msgid "Send SMS"
+msgstr "Envoyer SMS"
+
+msgid "Send SMS notifications when order status changes"
+msgstr "Envoyer des notifications SMS lors du changement de statut de commande"
+
+msgid "Send SMS to admin when new orders are placed"
+msgstr "Envoyer un SMS à l'administrateur lors de nouvelles commandes"
+
+msgid "Sending..."
+msgstr "Envoi en cours..."
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Show opt-out checkbox at checkout"
+msgstr "Afficher la case de désinscription au paiement"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Test Connection"
+msgstr "Tester la connexion"
+
+msgid "Test the connection to ensure it works."
+msgstr "Tester la connexion pour s'assurer qu'elle fonctionne."
+
+msgid "Testing connection..."
+msgstr "Test de connexion en cours..."
+
+msgid "Unknown API error."
+msgstr "Erreur API inconnue."
+
+msgid "Your 64-character API token from SelfHosted SMS. Get it from your account at apitosms.com"
+msgstr "Votre jeton API de 64 caractères de SelfHosted SMS. Obtenez-le depuis votre compte sur apitosms.com"
+
+msgid "characters"
+msgstr "caractères"
+
+msgid "configure your API settings"
+msgstr "configurer vos paramètres API"
+
+msgid "I do not want to receive SMS notifications about my order"
+msgstr "Je ne souhaite pas recevoir de notifications SMS concernant ma commande"
+
+msgid "Please enter a valid phone number for SMS notifications."
+msgstr "Veuillez entrer un numéro de téléphone valide pour les notifications SMS."
+
+msgid "Customer opted out of SMS notifications."
+msgstr "Le client a refusé les notifications SMS."
+
+msgid "Order has no billing phone number."
+msgstr "La commande n'a pas de numéro de téléphone de facturation."
+
+msgid "Please enter API Token first."
+msgstr "Veuillez d'abord entrer le jeton API."
+
+msgid "Please enter phone and message."
+msgstr "Veuillez entrer le téléphone et le message."
+
+msgid "Connection error"
+msgstr "Erreur de connexion"

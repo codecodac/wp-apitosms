@@ -1,0 +1,288 @@
+# SelfHosted SMS - Romanian Translation
+# Copyright (C) 2024 ApiToSMS
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SelfHosted SMS 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-28 00:00+0000\n"
+"PO-Revision-Date: 2024-02-28 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "API Settings"
+msgstr "Setări API"
+
+msgid "API Token"
+msgstr "Token API"
+
+msgid "API token is required."
+msgstr "Token-ul API este necesar."
+
+msgid "Actions"
+msgstr "Acțiuni"
+
+msgid "Admin Notifications"
+msgstr "Notificări administrator"
+
+msgid "Admin Phone Number"
+msgstr "Număr telefon administrator"
+
+msgid "All messages failed validation."
+msgstr "Toate mesajele au eșuat la validare."
+
+msgid "Allow customers to opt out of SMS notifications."
+msgstr "Permite clienților să renunțe la notificările SMS."
+
+msgid "Available Hooks"
+msgstr "Hook-uri disponibile"
+
+msgid "Available Placeholders"
+msgstr "Variabile disponibile"
+
+msgid "Configure notifications sent to store administrators."
+msgstr "Configurează notificările trimise administratorilor magazinului."
+
+msgid "Configure when and how SMS notifications are sent."
+msgstr "Configurează când și cum sunt trimise notificările SMS."
+
+msgid "Configure which order statuses should trigger SMS notifications."
+msgstr "Configurează ce statusuri de comandă să declanșeze notificări SMS."
+
+msgid "Configure your SelfHosted SMS server connection."
+msgstr "Configurează conexiunea la serverul SelfHosted SMS."
+
+msgid "Connection failed:"
+msgstr "Conexiune eșuată:"
+
+msgid "Connection successful!"
+msgstr "Conexiune reușită!"
+
+msgid "Customize the SMS messages sent for each order status."
+msgstr "Personalizează mesajele SMS trimise pentru fiecare status de comandă."
+
+msgid "Customize your message templates for each status."
+msgstr "Personalizează șabloanele de mesaje pentru fiecare status."
+
+msgid "Date"
+msgstr "Dată"
+
+msgid "Description"
+msgstr "Descriere"
+
+msgid "Developer API"
+msgstr "API pentru dezvoltatori"
+
+msgid "Docs"
+msgstr "Documentație"
+
+msgid "Documentation"
+msgstr "Documentație"
+
+msgid "Enable Order Notifications"
+msgstr "Activează notificările de comandă"
+
+msgid "Enter phone number with country code."
+msgstr "Introduceți numărul de telefon cu prefixul țării."
+
+msgid "Failed to send:"
+msgstr "Trimitere eșuată:"
+
+msgid "Filters"
+msgstr "Filtre"
+
+msgid "Go to Settings and enter your SelfHosted SMS API Token (from apitosms.com)."
+msgstr "Mergeți la Setări și introduceți token-ul API SelfHosted SMS (de pe apitosms.com)."
+
+msgid "Hook"
+msgstr "Hook"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "Message %d: Invalid phone number format."
+msgstr "Mesaj %d: Format de număr de telefon invalid."
+
+msgid "Message %d: Message text is required."
+msgstr "Mesaj %d: Textul mesajului este necesar."
+
+msgid "Message Templates"
+msgstr "Șabloane de mesaje"
+
+msgid "Message sent when order status changes to %s."
+msgstr "Mesaj trimis când statusul comenzii se schimbă în %s."
+
+msgid "New Order Notifications"
+msgstr "Notificări comandă nouă"
+
+msgid "No SMS messages logged yet."
+msgstr "Nu există mesaje SMS înregistrate încă."
+
+msgid "No messages to send."
+msgstr "Nu există mesaje de trimis."
+
+msgid "Notification Settings"
+msgstr "Setări notificări"
+
+msgid "Notify on Status"
+msgstr "Notifică la status"
+
+msgid "Order"
+msgstr "Comandă"
+
+msgid "Permission denied."
+msgstr "Permisiune refuzată."
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Phone Number"
+msgstr "Număr de telefon"
+
+msgid "Phone and message are required."
+msgstr "Telefonul și mesajul sunt necesare."
+
+msgid "Phone number to receive admin notifications."
+msgstr "Număr de telefon pentru a primi notificări de administrator."
+
+msgid "Placeholder"
+msgstr "Variabilă"
+
+msgid "Please configure your API settings before sending SMS."
+msgstr "Vă rugăm să configurați setările API înainte de a trimite SMS."
+
+msgid "Quick Start"
+msgstr "Pornire rapidă"
+
+msgid "SMS Log"
+msgstr "Jurnal SMS"
+
+msgid "SMS Opt-out"
+msgstr "Renunțare SMS"
+
+msgid "SMS sent successfully!"
+msgstr "SMS trimis cu succes!"
+
+msgid "Select which order statuses should trigger SMS notifications."
+msgstr "Selectați ce statusuri de comandă să declanșeze notificări SMS."
+
+msgid "SelfHosted SMS"
+msgstr "SelfHosted SMS"
+
+msgid "SelfHosted SMS API is not configured."
+msgstr "API-ul SelfHosted SMS nu este configurat."
+
+msgid "SelfHosted SMS is not configured. Please %s to start sending SMS notifications."
+msgstr "SelfHosted SMS nu este configurat. Vă rugăm să %s pentru a începe să trimiteți notificări SMS."
+
+msgid "Send SMS"
+msgstr "Trimite SMS"
+
+msgid "Send SMS notifications when order status changes"
+msgstr "Trimite notificări SMS când se schimbă statusul comenzii"
+
+msgid "Send SMS to admin when new orders are placed"
+msgstr "Trimite SMS administratorului când sunt plasate comenzi noi"
+
+msgid "Sending..."
+msgstr "Se trimite..."
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Show opt-out checkbox at checkout"
+msgstr "Afișează caseta de renunțare la finalizare"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Test Connection"
+msgstr "Testează conexiunea"
+
+msgid "Test the connection to ensure it works."
+msgstr "Testează conexiunea pentru a te asigura că funcționează."
+
+msgid "Testing connection..."
+msgstr "Se testează conexiunea..."
+
+msgid "Unknown API error."
+msgstr "Eroare API necunoscută."
+
+msgid "Your 64-character API token from SelfHosted SMS. Get it from your account at apitosms.com"
+msgstr "Token-ul API de 64 de caractere de la SelfHosted SMS. Obține-l din contul tău de pe apitosms.com"
+
+msgid "characters"
+msgstr "caractere"
+
+msgid "configure your API settings"
+msgstr "configurați setările API"
+
+msgid "I do not want to receive SMS notifications about my order"
+msgstr "Nu doresc să primesc notificări SMS despre comanda mea"
+
+msgid "Please enter a valid phone number for SMS notifications."
+msgstr "Vă rugăm să introduceți un număr de telefon valid pentru notificările SMS."
+
+msgid "Customer opted out of SMS notifications."
+msgstr "Clientul a renunțat la notificările SMS."
+
+msgid "Order has no billing phone number."
+msgstr "Comanda nu are număr de telefon pentru facturare."
+
+msgid "Please enter API Token first."
+msgstr "Vă rugăm să introduceți mai întâi token-ul API."
+
+msgid "Please enter phone and message."
+msgstr "Vă rugăm să introduceți telefonul și mesajul."
+
+msgid "Connection error"
+msgstr "Eroare de conexiune"
+
+msgid "Hi {customer_name}, your order #{order_id} is now being processed. Thank you for shopping with {shop_name}!"
+msgstr "Bună {customer_name}, comanda ta #{order_id} este acum în procesare. Îți mulțumim că ai cumpărat de la {shop_name}!"
+
+msgid "Hi {customer_name}, your order #{order_id} has been completed. Thank you for shopping with {shop_name}!"
+msgstr "Bună {customer_name}, comanda ta #{order_id} a fost finalizată. Îți mulțumim că ai cumpărat de la {shop_name}!"
+
+msgid "Hi {customer_name}, your order #{order_id} has been shipped! Track your package at: {tracking_url}"
+msgstr "Bună {customer_name}, comanda ta #{order_id} a fost expediată! Urmărește coletul la: {tracking_url}"
+
+msgid "Hi {customer_name}, your order #{order_id} is on hold. Please contact us for more information."
+msgstr "Bună {customer_name}, comanda ta #{order_id} este în așteptare. Te rugăm să ne contactezi pentru mai multe informații."
+
+msgid "Hi {customer_name}, your order #{order_id} has been cancelled. If you have questions, please contact us."
+msgstr "Bună {customer_name}, comanda ta #{order_id} a fost anulată. Dacă ai întrebări, te rugăm să ne contactezi."
+
+msgid "Hi {customer_name}, your order #{order_id} has been refunded. The refund will appear in your account shortly."
+msgstr "Bună {customer_name}, comanda ta #{order_id} a fost rambursată. Rambursul va apărea în contul tău în curând."
+
+msgid "Hi {customer_name}, there was an issue with your order #{order_id}. Please contact us for assistance."
+msgstr "Bună {customer_name}, a apărut o problemă cu comanda ta #{order_id}. Te rugăm să ne contactezi pentru asistență."
+
+msgid "Hi {customer_name}, thank you for your order #{order_id}! We are awaiting payment confirmation."
+msgstr "Bună {customer_name}, îți mulțumim pentru comanda #{order_id}! Așteptăm confirmarea plății."
+
+msgid "Hi {customer_name}, your order #{order_id} status has been updated. Thank you for shopping with {shop_name}!"
+msgstr "Bună {customer_name}, statusul comenzii tale #{order_id} a fost actualizat. Îți mulțumim că ai cumpărat de la {shop_name}!"
+
+msgid "Reset to Default Messages"
+msgstr "Resetează la mesajele implicite"
+
+msgid "Are you sure you want to reset all message templates to their default values?"
+msgstr "Ești sigur că vrei să resetezi toate șabloanele de mesaje la valorile implicite?"
+
+msgid "Resetting..."
+msgstr "Se resetează..."
+
+msgid "Templates reset successfully! Save changes to apply."
+msgstr "Șabloanele au fost resetate cu succes! Salvează modificările pentru a aplica."
+
+msgid "Failed to reset templates."
+msgstr "Resetarea șabloanelor a eșuat."

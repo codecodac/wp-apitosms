@@ -1,0 +1,247 @@
+# SelfHosted SMS - Translation Template
+# Copyright (C) 2024 ApiToSMS
+# This file is distributed under the same license as the SelfHosted SMS plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SelfHosted SMS 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-02-28 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "API Settings"
+msgstr ""
+
+msgid "API Token"
+msgstr ""
+
+msgid "API token is required."
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Admin Notifications"
+msgstr ""
+
+msgid "Admin Phone Number"
+msgstr ""
+
+msgid "All messages failed validation."
+msgstr ""
+
+msgid "Allow customers to opt out of SMS notifications."
+msgstr ""
+
+msgid "Available Hooks"
+msgstr ""
+
+msgid "Available Placeholders"
+msgstr ""
+
+msgid "Configure notifications sent to store administrators."
+msgstr ""
+
+msgid "Configure when and how SMS notifications are sent."
+msgstr ""
+
+msgid "Configure which order statuses should trigger SMS notifications."
+msgstr ""
+
+msgid "Configure your SelfHosted SMS server connection."
+msgstr ""
+
+msgid "Connection failed:"
+msgstr ""
+
+msgid "Connection successful!"
+msgstr ""
+
+msgid "Customize the SMS messages sent for each order status."
+msgstr ""
+
+msgid "Customize your message templates for each status."
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Developer API"
+msgstr ""
+
+msgid "Docs"
+msgstr ""
+
+msgid "Documentation"
+msgstr ""
+
+msgid "Enable Order Notifications"
+msgstr ""
+
+msgid "Enter phone number with country code."
+msgstr ""
+
+msgid "Failed to send:"
+msgstr ""
+
+msgid "Filters"
+msgstr ""
+
+msgid "Go to Settings and enter your SelfHosted SMS API Token (from apitosms.com)."
+msgstr ""
+
+msgid "Hook"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Message %d: Invalid phone number format."
+msgstr ""
+
+msgid "Message %d: Message text is required."
+msgstr ""
+
+msgid "Message Templates"
+msgstr ""
+
+msgid "Message sent when order status changes to %s."
+msgstr ""
+
+msgid "New Order Notifications"
+msgstr ""
+
+msgid "No SMS messages logged yet."
+msgstr ""
+
+msgid "No messages to send."
+msgstr ""
+
+msgid "Notification Settings"
+msgstr ""
+
+msgid "Notify on Status"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Phone Number"
+msgstr ""
+
+msgid "Phone and message are required."
+msgstr ""
+
+msgid "Phone number to receive admin notifications."
+msgstr ""
+
+msgid "Placeholder"
+msgstr ""
+
+msgid "Please configure your API settings before sending SMS."
+msgstr ""
+
+msgid "Quick Start"
+msgstr ""
+
+msgid "SMS Log"
+msgstr ""
+
+msgid "SMS Opt-out"
+msgstr ""
+
+msgid "SMS sent successfully!"
+msgstr ""
+
+msgid "Select which order statuses should trigger SMS notifications."
+msgstr ""
+
+msgid "SelfHosted SMS"
+msgstr ""
+
+msgid "SelfHosted SMS API is not configured."
+msgstr ""
+
+msgid "SelfHosted SMS is not configured. Please %s to start sending SMS notifications."
+msgstr ""
+
+msgid "Send SMS"
+msgstr ""
+
+msgid "Send SMS notifications when order status changes"
+msgstr ""
+
+msgid "Send SMS to admin when new orders are placed"
+msgstr ""
+
+msgid "Sending..."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show opt-out checkbox at checkout"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Test Connection"
+msgstr ""
+
+msgid "Test the connection to ensure it works."
+msgstr ""
+
+msgid "Testing connection..."
+msgstr ""
+
+msgid "Unknown API error."
+msgstr ""
+
+msgid "Your 64-character API token from SelfHosted SMS. Get it from your account at apitosms.com"
+msgstr ""
+
+msgid "characters"
+msgstr ""
+
+msgid "configure your API settings"
+msgstr ""
+
+msgid "I do not want to receive SMS notifications about my order"
+msgstr ""
+
+msgid "Please enter a valid phone number for SMS notifications."
+msgstr ""
+
+msgid "Customer opted out of SMS notifications."
+msgstr ""
+
+msgid "Order has no billing phone number."
+msgstr ""
+
+msgid "Please enter API Token first."
+msgstr ""
+
+msgid "Please enter phone and message."
+msgstr ""
+
+msgid "Connection error"
+msgstr ""

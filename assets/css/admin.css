@@ -1,0 +1,201 @@
+/**
+ * SelfHosted SMS Admin Styles
+ *
+ * @package ApiToSMS
+ */
+
+/* Settings wrapper */
+.shsms-settings-wrapper {
+    max-width: 900px;
+}
+
+/* Tabs */
+.shsms-tabs {
+    margin-bottom: 20px;
+}
+
+.shsms-tab-content {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-top: none;
+    padding: 20px;
+}
+
+/* Form elements */
+.shsms-form textarea {
+    width: 100%;
+}
+
+/* Status badges */
+.shsms-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.shsms-status-queued {
+    background: #f0f6fc;
+    color: #0969da;
+}
+
+.shsms-status-sent {
+    background: #dafbe1;
+    color: #1a7f37;
+}
+
+.shsms-status-failed {
+    background: #ffebe9;
+    color: #cf222e;
+}
+
+.shsms-status-delivered {
+    background: #dafbe1;
+    color: #1a7f37;
+}
+
+/* Order meta box */
+.shsms-order-box p {
+    margin: 10px 0;
+}
+
+.shsms-order-box textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.shsms-opt-out-notice {
+    color: #d63638;
+    font-style: italic;
+}
+
+.shsms-not-configured {
+    color: #996800;
+}
+
+/* Send form */
+#shsms-send-form .form-table th {
+    width: 150px;
+}
+
+#shsms-send-status {
+    margin-left: 10px;
+    font-style: italic;
+}
+
+#shsms-send-status.success {
+    color: #00a32a;
+}
+
+#shsms-send-status.error {
+    color: #d63638;
+}
+
+/* Character counter */
+#shsms-char-count {
+    font-weight: bold;
+}
+
+/* Test connection */
+#shsms-test-result {
+    margin-left: 10px;
+}
+
+#shsms-test-result.success {
+    color: #00a32a;
+}
+
+#shsms-test-result.error {
+    color: #d63638;
+}
+
+/* Documentation */
+.shsms-docs {
+    max-width: 900px;
+}
+
+.shsms-docs-section {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.shsms-docs-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.shsms-docs-section h3 {
+    margin-top: 20px;
+}
+
+.shsms-docs-section pre {
+    background: #f6f7f7;
+    border: 1px solid #c3c4c7;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.shsms-docs-section code {
+    background: #f6f7f7;
+    padding: 2px 6px;
+}
+
+.shsms-docs-section pre code {
+    padding: 0;
+}
+
+.shsms-docs-section table {
+    margin-top: 10px;
+}
+
+.shsms-docs-section table code {
+    white-space: nowrap;
+}
+
+/* Log page */
+.shsms-log-table .column-id {
+    width: 60px;
+}
+
+.shsms-log-table .column-phone {
+    width: 150px;
+}
+
+.shsms-log-table .column-status {
+    width: 100px;
+}
+
+.shsms-log-table .column-order {
+    width: 80px;
+}
+
+.shsms-log-table .column-date {
+    width: 150px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .shsms-tabs .nav-tab {
+        display: block;
+        margin-right: 0;
+        margin-bottom: -1px;
+    }
+
+    .shsms-tabs .nav-tab-active {
+        border-bottom-color: #c3c4c7;
+    }
+
+    #shsms-send-form .form-table th {
+        width: 100%;
+        display: block;
+    }
+
+    #shsms-send-form .form-table td {
+        display: block;
+        padding-left: 0;
+    }
+}
